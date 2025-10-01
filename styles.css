@@ -1,0 +1,25 @@
+html {
+    font-family: sans-serif;
+}
+
+.page-title {
+    font-weight:100;
+    font-size: 16px;
+}
+
+.item {
+    background-color: gray;
+    border-width: 4px;
+    border-style: solid;
+    border-color: blue;
+    border-radius: 10px;
+    color: lightgray;
+    display: inline;
+    margin: 20px;
+    padding: 20px;
+
+    font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
